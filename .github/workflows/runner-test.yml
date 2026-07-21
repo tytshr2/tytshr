@@ -1,0 +1,13 @@
+name: Public Runner Test
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Confirm runner
+        run: echo GITHUB_PUBLIC_ACTIONS_RUNNER_OK
